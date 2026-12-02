@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X 动图下载器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="brand">
+      <img class="brand-icon" src="../icons/icon48.png" alt="">
+      <div>
+        <h1>X 动图下载器</h1>
+        <p>GIF · MP4 一键保存</p>
+      </div>
+    </div>
+    <span class="local-badge">本地转换</span>
+  </header>
+
+  <main class="content">
+    <div id="state" class="state" hidden></div>
+    <div id="list" class="list"></div>
+  </main>
+
+  <footer class="settings">
+    <label class="setting">
+      <span>GIF 画质</span>
+      <select id="quality">
+        <option value="light">轻量 · 360p / 12fps</option>
+        <option value="standard">标准 · 480p / 15fps</option>
+        <option value="high">高清 · 720p / 24fps</option>
+      </select>
+    </label>
+    <label class="setting">
+      <span>最长时长</span>
+      <select id="maxDuration">
+        <option value="15">15 秒</option>
+        <option value="30">30 秒</option>
+        <option value="60">60 秒</option>
+      </select>
+    </label>
+    <p class="privacy">GIF 在浏览器本地逐帧生成，视频不会上传到服务器。</p>
+  </footer>
+
+  <div id="status" class="status" hidden></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
